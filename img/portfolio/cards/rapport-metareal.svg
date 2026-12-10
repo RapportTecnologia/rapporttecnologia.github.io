@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Rapport MetaReal — Do virtual ao real</title>
+  <desc id="desc">Ilustração de uma residência sobre lotes, representando visita virtual, configuração e simulação imobiliária.</desc>
+  <rect width="1200" height="800" fill="#222222"/>
+  <circle cx="1010" cy="140" r="210" fill="#712d23"/>
+  <path d="M120 445 590 250 1080 445 610 665Z" fill="#712d23" stroke="#fcc650" stroke-width="4"/>
+  <path d="m270 507 470-195M430 573l470-195M290 375l490 202M450 308l490 202" fill="none" stroke="#f7d4ca" stroke-width="3" opacity=".45"/>
+  <path d="m470 400 140-95 150 95v155l-150 64-140-64Z" fill="#ffffff"/>
+  <path d="m610 305 150 95-150 63-140-63Z" fill="#F05F40"/>
+  <path d="m610 463 150-63v155l-150 64Z" fill="#f7d4ca"/>
+  <path d="m520 466 48 20v72l-48-20Z" fill="#222222"/>
+  <path d="m655 478 60-25v50l-60 25Z" fill="#712d23"/>
+  <text x="80" y="105" fill="#ffffff" font-family="Arial, sans-serif" font-size="62" font-weight="700">Rapport MetaReal</text>
+  <text x="84" y="158" fill="#fcc650" font-family="Arial, sans-serif" font-size="32">Do virtual ao real.</text>
+  <text x="80" y="715" fill="#ffffff" font-family="Arial, sans-serif" font-size="30">Visite. Configure. Simule.</text>
+  <text x="80" y="760" fill="#f7d4ca" font-family="Arial, sans-serif" font-size="24">Experiência imobiliária 2D/3D + Web3 · Demonstração</text>
+</svg>
